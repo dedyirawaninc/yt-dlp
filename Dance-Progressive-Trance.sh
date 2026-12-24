@@ -32,6 +32,7 @@ if [ ! -s "$url_list" ]; then
 fi
 
 "$script_dir/download.sh" \
+    --no-overwrites \
     --paths "$output_path" \
     --batch-file "$url_list" \
     "$@"
